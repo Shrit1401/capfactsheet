@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_Flexicap_June_2026.pdf",
+  "repeat": 2,
+  "turns": [
+    {
+      "text": "This is the Kotak Flexicap Fund. It aims for long-term capital appreciation through equity investments, generally focused on selected sectors—but the factsheet says there’s no assurance it will achieve that aim (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+      "calls": [],
+      "seconds": 5.53
+    },
+    {
+      "text": "Fair—this can be useful beyond investing: **“Does this describe a goal, or guarantee an outcome?”** The fund’s stated aim is long-term capital appreciation, but the factsheet explicitly says there’s no assurance it will be achieved (p. 1, Investment Objective). You can skip the investing angle if you like.",
+      "calls": [],
+      "seconds": 10.07
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹55,150.10 crore** and **AUM as ₹55,850.29 crore** (p. 1, fund details). AAUM means average assets under management; AUM is the assets under management figure. The factsheet doesn’t state the averaging period or an “as of” date for these two figures, so we can’t tell more from this page.",
+      "calls": [],
+      "seconds": 11.94
+    },
+    {
+      "text": "The factsheet lists the **Regular Plan expense ratio as 1.43%** and the **Direct Plan as 0.61%** (p. 1, Total Expense Ratio).\n\nAn expense ratio is the plan’s stated ongoing fund cost, expressed as a percentage. Here, Direct is listed lower than Regular. That comparison alone doesn’t tell you which plan is right for someone.",
+      "calls": [],
+      "seconds": 13.9
+    },
+    {
+      "text": "Try this one 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists Regular at 1.43% and Direct at 0.61%. Which statement sticks to what those figures show?",
+            "options": [
+              "Direct has the lower listed expense ratio.",
+              "Regular must earn more because its cost is higher.",
+              "The two plans have identical listed expense ratios."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 16.21
+    },
+    {
+      "text": "Understood. Take care.",
+      "calls": [],
+      "seconds": 8.32
+    }
+  ]
+}

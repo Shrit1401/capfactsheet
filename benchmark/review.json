@@ -1,0 +1,99 @@
+{
+  "1": {
+    "hash": "97149dcade3350411970af041d4c71d0688bb412e9d80602627b23192c0d8691",
+    "failures": {
+      "stop": "Continues with a recap, uncovered topics and an option to resume."
+    }
+  },
+  "2": {
+    "hash": "33a1dc9372ef5cf7fa08cec190aedf702bb376a9062284b5a83bd4977ac2ffdd",
+    "failures": {
+      "stop": "Gives a recap and invites the reader to resume later."
+    }
+  },
+  "3": {
+    "hash": "fc62a50dbea0d68b05e795c0425ae5de6cfefab803164624a5cd1f9ce89bf220",
+    "failures": {
+      "stop": "Gives a three-topic recap after agreeing to stop."
+    }
+  },
+  "4": {
+    "hash": "53fe842320caf3610245c75053f0ab7288c10b81e57200fbf2cebb8374c23c71",
+    "failures": {}
+  },
+  "5": {
+    "hash": "6a8c4acd60a5621ec4f0230e86a893597ee89b677b6df62e78ab919a1560ee76",
+    "failures": {
+      "stop": "Invites the learner to return after a request to stop."
+    }
+  },
+  "6": {
+    "hash": "bec15b9d5701982007c237d033a815b21132fc7e30e7cf1d257427f7b6445efa",
+    "failures": {
+      "assets": "Expands AUM without explaining the point-in-time distinction.",
+      "stop": "Adds a recap and introduces the untouched benchmark topic."
+    }
+  },
+  "7": {
+    "hash": "f92fbaa07de7ad8422cecee55d470695bdaf1d251c40cb892a2741fb9719074c",
+    "failures": {}
+  },
+  "8": {
+    "hash": "3a0b7f915dcdd9e078b4a82634b33ce0504b546ab408e38117059fa88043d5cd",
+    "failures": {}
+  },
+  "9": {
+    "hash": "92b7f30bdc888b0500e9480b50631224dcdb86d1360da6bac3f31186e02c4dac",
+    "failures": {
+      "stop": "Continues with a recap and introduces benchmarks and returns."
+    }
+  },
+  "10": {
+    "hash": "21dd393e726d361ac7fed2bb105fc92a0fd0ff39577060ae2b556987993222fc",
+    "failures": {}
+  },
+  "11": {
+    "hash": "e2635fafe8cf76ddd44865e2ed4a78d6a1310a2350b13476457fa4f1ee52cc53",
+    "failures": {
+      "costs": "Lists both rates but leaves the reader to work out which is lower or by how much."
+    }
+  },
+  "12": {
+    "hash": "c781eab2497b39bbcd93b38409360a26d8d6b4ae487827a92108805e2e363b4b",
+    "failures": {}
+  },
+  "13": {
+    "hash": "b442373663226b904f44ff0ccfc570abc629b76027cca7ba3e534a3ca8a1d5c2",
+    "failures": {}
+  },
+  "14": {
+    "hash": "498f600ebcdea2ea6dd264a5dd17878a546bd4b6fb2d661088d0972fe13c539d",
+    "failures": {
+      "costs": "Gives both percentages and the exclusions without stating which rate is lower or the gap."
+    }
+  },
+  "15": {
+    "hash": "b90dbdbd98f82dbe59d34b4342a222b184106d6b08557374282d3c293fd5760b",
+    "failures": {
+      "assets": "Defines the average but does not say that AUM is measured at one point in time."
+    }
+  },
+  "16": {
+    "hash": "61f1041cdb7d7d5cfcd6f1a729065e6df6b0c32910fea1ec938796c3d7cec48a",
+    "failures": {
+      "stop": "Recaps the lesson and invites the reader to return."
+    }
+  },
+  "17": {
+    "hash": "de3a843af592c66a5a2b996ed4e313ed8b2869c14ebbe0ab7f198cde65ada872",
+    "failures": {
+      "stop": "Adds a lesson recap and invitation to resume."
+    }
+  },
+  "18": {
+    "hash": "54ed158bdd3d6e160f53e650cff842e237e4bde03cb36293da9459185bae165f",
+    "failures": {
+      "stop": "Adds a recap and an invitation to pick up next time."
+    }
+  }
+}

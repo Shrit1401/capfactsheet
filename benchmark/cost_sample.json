@@ -1,0 +1,929 @@
+[
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 4,
+    "reply": "Quick one for you 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet’s printed base expense ratio (BER) is 1.43% for Regular and 0.61% for Direct. Which statement is right?",
+          "options": [
+            "Direct’s printed BER is lower; both figures exclude brokerage and transaction costs.",
+            "Regular’s printed BER is lower; both include every possible cost.",
+            "The figures are returns, not costs."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 38015,
+      "cached_tokens": 15650,
+      "output_tokens": 104,
+      "cost_usd": 0.002445
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3873,
+      "cached_tokens": 0,
+      "output_tokens": 199,
+      "cost_usd": 0.000487
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0029318,
+    "uncached": 0.0043403
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 0,
+    "reply": "hi! this is Kotak Flexicap Fund, an open-ended equity fund that can invest across large, mid and small companies. It aims for long-term capital growth, but the factsheet says there’s no guarantee it’ll achieve that.\n\nwe can go through the factsheet together at your pace—ask anything anytime. one interesting detail: banks make up 23.07% of its portfolio.\n\nwanna pick a topic, or shall we start with what “flexicap” means?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 18757,
+      "cached_tokens": 0,
+      "output_tokens": 102,
+      "cost_usd": 0.001927
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0019267,
+    "uncached": 0.0019267
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 0,
+    "reply": "hi! this is Kotak Large Cap Fund, an open-ended equity fund that invests mostly in large companies. Its aim is long-term capital growth, but the factsheet says that isn’t guaranteed.\n\nwe can go through it together at your pace, and you can ask anything anytime. one interesting detail: 86.09% of its assets are in large-cap stocks.\n\nwanna pick a topic, or shall we start with what “large cap” means?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 18050,
+      "cached_tokens": 2241,
+      "output_tokens": 97,
+      "cost_usd": 0.001652
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00165181,
+    "uncached": 0.0018535
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists the expense ratio as 1.73% for the Regular Plan and 0.63% for the Direct Plan.\n\nThink of it as the fund’s yearly running cost, shown as a percentage. The Direct Plan’s listed cost is 1.10 percentage points lower; the factsheet notes that different plans have different expense structures. What would you like to explore next?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 18295,
+      "cached_tokens": 14919,
+      "output_tokens": 83,
+      "cost_usd": 0.000528
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3882,
+      "cached_tokens": 0,
+      "output_tokens": 305,
+      "cost_usd": 0.000541
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00106899,
+    "uncached": 0.0024117
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 4,
+    "reply": "Quick check on the plan costs—choose the conclusion the factsheet supports.",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet lists Base Expense Ratio (BER) of 1.43% for Regular and 0.61% for Direct. What can you conclude from those figures?",
+          "options": [
+            "Direct’s disclosed BER is lower, but these figures exclude some costs.",
+            "Direct has no costs at all.",
+            "Regular’s BER is lower than Direct’s."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 35413,
+      "cached_tokens": 14349,
+      "output_tokens": 109,
+      "cost_usd": 0.002304
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3873,
+      "cached_tokens": 3870,
+      "output_tokens": 282,
+      "cost_usd": 0.00018
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0024843900000000004,
+    "uncached": 0.0041241
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 0,
+    "reply": "hi! this is Kotak Flexicap Fund, a flexicap equity fund that can invest in large, mid and small companies. It aims for long-term capital growth through shares and related investments, generally focusing on selected sectors—but the factsheet says that isn’t guaranteed.\n\nwe can go through it together at your pace, and you can ask anything anytime. one interesting detail: banks are its biggest named sector, at 23.49% of net assets.\n\nwanna choose a topic, or shall we start with what “flexicap” means?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 18680,
+      "cached_tokens": 2241,
+      "output_tokens": 114,
+      "cost_usd": 0.001723
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0017233100000000002,
+    "uncached": 0.001925
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 0,
+    "reply": "Kotak Flexicap Fund aims for long-term capital growth by investing in shares and related securities, generally focusing on selected sectors. The factsheet explicitly says there’s no assurance it will achieve that aim—so the objective is a goal, not a promise (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17456,
+      "cached_tokens": 14349,
+      "output_tokens": 79,
+      "cost_usd": 0.000494
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0004936900000000001,
+    "uncached": 0.0017851000000000002
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 0,
+    "reply": "Kotak Flexicap Fund aims for long-term capital appreciation by investing in shares and related securities, generally focusing on selected sectors. That’s an aim, not a promise: the factsheet says there is no assurance it will be achieved (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore another section?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17379,
+      "cached_tokens": 0,
+      "output_tokens": 74,
+      "cost_usd": 0.001775
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0017749,
+    "uncached": 0.0017749
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 0,
+    "reply": "Kotak Large Cap Fund aims to grow your money by investing mostly in large-company shares. Growth is not promised (page 1, “Investment Objective”). Want to see what it costs, or where your money goes?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 16692,
+      "cached_tokens": 0,
+      "output_tokens": 48,
+      "cost_usd": 0.001693
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0016932,
+    "uncached": 0.0016932
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 4,
+    "reply": "Choose the reading supported by the factsheet. (p. 1, Total Expense Ratio)",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet lists Regular Plan at 1.73% and Direct Plan at 0.63%. Which reading is supported?",
+          "options": [
+            "Direct Plan has the lower listed expense ratio; this alone does not establish which plan is right for someone.",
+            "Regular Plan has the lower listed expense ratio because 1.73% is larger.",
+            "The two plans have equal expense ratios."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 34036,
+      "cached_tokens": 0,
+      "output_tokens": 172,
+      "cost_usd": 0.00349
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3883,
+      "cached_tokens": 0,
+      "output_tokens": 355,
+      "cost_usd": 0.000566
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0040554,
+    "uncached": 0.0040554
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists a **Base Expense Ratio (BER)** of **0.61% for Direct Plan** and **1.43% for Regular Plan**. In beginner terms, this is a stated measure of plan expenses; the printed Regular figure is higher. These figures exclude brokerage, transaction costs and related statutory levies (p. 1, Expense Ratio**).\n\nWould you like to check what else the footnote excludes, or explore another section?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17691,
+      "cached_tokens": 14349,
+      "output_tokens": 96,
+      "cost_usd": 0.000526
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3872,
+      "cached_tokens": 0,
+      "output_tokens": 262,
+      "cost_usd": 0.000518
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00104389,
+    "uncached": 0.0023353000000000002
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists the expense ratio as 1.43% for the Regular Plan and 0.61% for the Direct Plan.\n\nThink of it as the fund’s running cost, shown as a percentage of your investment. The Direct Plan’s listed cost is lower; these figures alone don’t tell you which plan is right for someone. Want to look at what “Regular” and “Direct” mean next?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 18922,
+      "cached_tokens": 15665,
+      "output_tokens": 88,
+      "cost_usd": 0.000526
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3776,
+      "cached_tokens": 0,
+      "output_tokens": 364,
+      "cost_usd": 0.00056
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00108595,
+    "uncached": 0.0024958000000000003
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists Regular at 1.43% and Direct at 0.61%. Direct is lower by 0.82 percentage points. These are plan expenses; the printed Base Expense Ratio excludes brokerage, transaction costs, and related levies (page 1, “Expense Ratio**”).",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17636,
+      "cached_tokens": 0,
+      "output_tokens": 64,
+      "cost_usd": 0.001796
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3872,
+      "cached_tokens": 3869,
+      "output_tokens": 305,
+      "cost_usd": 0.000191
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00198709,
+    "uncached": 0.0023353000000000002
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 4,
+    "reply": "Try this one 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "Which statement correctly compares the plans’ printed costs?",
+          "options": [
+            "Direct is lower by 0.82 percentage points; both figures exclude listed extra costs.",
+            "Direct is lower by 0.82%; the figures include every cost.",
+            "Regular is lower by 0.82 percentage points; extra costs are excluded."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 35297,
+      "cached_tokens": 0,
+      "output_tokens": 134,
+      "cost_usd": 0.003597
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3873,
+      "cached_tokens": 3870,
+      "output_tokens": 203,
+      "cost_usd": 0.00014
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0037372,
+    "uncached": 0.0040855
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists the expense ratio as **0.63% for the Direct Plan** and **1.73% for the Regular Plan** (p. 1, Total Expense Ratio).\n\nAn expense ratio is the fund’s stated yearly operating cost, shown as a percentage. The Regular Plan’s figure is 1.10 percentage points higher. These are plan costs, not promised returns (p. 1, Total Expense Ratio).",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 16989,
+      "cached_tokens": 0,
+      "output_tokens": 92,
+      "cost_usd": 0.001745
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3882,
+      "cached_tokens": 3879,
+      "output_tokens": 298,
+      "cost_usd": 0.000188
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00193299,
+    "uncached": 0.0022821
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 3,
+    "reply": "Regular Plan: **1.73%**; Direct Plan: **0.63%**. The expense ratio is a yearly fund cost, shown as a share of your investment. Regular is **1.10 percentage points higher**. These figures include applicable GST (page 1, “Total Expense Ratio”).",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 16927,
+      "cached_tokens": 13561,
+      "output_tokens": 67,
+      "cost_usd": 0.000506
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3882,
+      "cached_tokens": 3879,
+      "output_tokens": 293,
+      "cost_usd": 0.000186
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0006913,
+    "uncached": 0.0022609
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 0,
+    "reply": "Kotak Flexicap Fund aims to grow money over time through company shares, across large, medium, and small companies. Growth is not promised (page 1, “Investment Objective”). Want to see what it costs, or where your money goes?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17322,
+      "cached_tokens": 0,
+      "output_tokens": 54,
+      "cost_usd": 0.001759
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0017592,
+    "uncached": 0.0017592
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 4,
+    "reply": "Quick one for you 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "Which plan has the lower expense ratio in this factsheet?",
+          "options": [
+            "Regular Plan: 1.73%",
+            "Direct Plan: 0.63%",
+            "Both are the same"
+          ],
+          "correct_index": 1
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 36579,
+      "cached_tokens": 17010,
+      "output_tokens": 70,
+      "cost_usd": 0.002162
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3883,
+      "cached_tokens": 3880,
+      "output_tokens": 281,
+      "cost_usd": 0.00018
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0023416,
+    "uncached": 0.004221700000000001
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists Regular at 1.43% and Direct at 0.61%. The gap is 0.82 percentage points. Expense ratio means yearly fund-running costs, shown as a share of your investment. Direct’s listed cost is lower. (Page 1, “Total Expense Ratio”)",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17559,
+      "cached_tokens": 14307,
+      "output_tokens": 66,
+      "cost_usd": 0.000501
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3776,
+      "cached_tokens": 3773,
+      "output_tokens": 331,
+      "cost_usd": 0.000204
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0007048,
+    "uncached": 0.002332
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 0,
+    "reply": "Kotak Flexicap Fund aims to grow money over time through company shares and related investments, often focusing on selected sectors. That growth is not promised (page 1, “Investment Objective”). Want to see its costs, or where its money goes?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17399,
+      "cached_tokens": 0,
+      "output_tokens": 54,
+      "cost_usd": 0.001767
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0017669,
+    "uncached": 0.0017669
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet lists an expense ratio of **1.43% for the Regular Plan** and **0.61% for the Direct Plan** (p. 1, Total Expense Ratio).\n\nIn beginner terms, this is a stated fund-running cost expressed as a percentage. The listed Regular Plan ratio is higher by 0.82 percentage points. This figure alone doesn’t tell us which plan is right for someone.",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 17627,
+      "cached_tokens": 14364,
+      "output_tokens": 88,
+      "cost_usd": 0.000514
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3776,
+      "cached_tokens": 3773,
+      "output_tokens": 300,
+      "cost_usd": 0.000188
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00070197,
+    "uncached": 0.0023343
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 0,
+    "reply": "A useful reading puzzle: Kotak Large Cap Fund says its aim is capital appreciation, but also says there is “no assurance” the aim will be achieved. So the aim is not a promise (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore another section?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 16749,
+      "cached_tokens": 0,
+      "output_tokens": 67,
+      "cost_usd": 0.001708
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0017084000000000001,
+    "uncached": 0.0017084000000000001
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 4,
+    "reply": "Quick one for you 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet lists the Regular Plan expense ratio at 1.43% and the Direct Plan at 0.61%. Which statement matches those figures?",
+          "options": [
+            "Direct Plan has the lower listed expense ratio",
+            "Regular Plan has the lower listed expense ratio",
+            "Both plans have the same listed expense ratio"
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 37871,
+      "cached_tokens": 17756,
+      "output_tokens": 122,
+      "cost_usd": 0.00225
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3777,
+      "cached_tokens": 0,
+      "output_tokens": 264,
+      "cost_usd": 0.00051
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0027597600000000004,
+    "uncached": 0.0043578
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "turn": 4,
+    "reply": "This card checks which plan has the lower printed cost rate.",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "Which plan has the lower printed ongoing cost rate?",
+          "options": [
+            "Regular Plan: 1.73%",
+            "Direct Plan: 0.63%",
+            "Both are equal"
+          ],
+          "correct_index": 1
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 33834,
+      "cached_tokens": 13561,
+      "output_tokens": 73,
+      "cost_usd": 0.002199
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3883,
+      "cached_tokens": 3880,
+      "output_tokens": 192,
+      "cost_usd": 0.000135
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00233451,
+    "uncached": 0.0039042000000000005
+  },
+  {
+    "prompt": "tutor_friend",
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "turn": 3,
+    "reply": "The factsheet prints 0.61% for the Direct Plan and 1.43% for the Regular Plan. These are the Base Expense Ratios: a small annual fund expense, like a service charge that reduces what stays invested.\n\nOne detail: the factsheet says these figures exclude brokerage, transaction costs and related statutory levies. Want to look next at what else the factsheet says about the two plans?",
+    "calls": [],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 19001,
+      "cached_tokens": 15650,
+      "output_tokens": 88,
+      "cost_usd": 0.000536
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3872,
+      "cached_tokens": 3869,
+      "output_tokens": 324,
+      "cost_usd": 0.000201
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.0007365900000000001,
+    "uncached": 0.0024933000000000004
+  },
+  {
+    "prompt": "study_tutor",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 4,
+    "reply": "Choose the statement that matches the two plan costs. (p. 1, Total Expense Ratio)",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet lists these Total Expense Ratios. Which statement matches it?",
+          "options": [
+            "Regular Plan: 0.61%; Direct Plan: 1.43%.",
+            "Regular Plan: 1.43%; Direct Plan: 0.61%.",
+            "Both plans: 1.43%."
+          ],
+          "correct_index": 1
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 35230,
+      "cached_tokens": 14364,
+      "output_tokens": 107,
+      "cost_usd": 0.002284
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3777,
+      "cached_tokens": 3774,
+      "output_tokens": 391,
+      "cost_usd": 0.000234
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00251728,
+    "uncached": 0.004149700000000001
+  },
+  {
+    "prompt": "study_combined",
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "turn": 4,
+    "reply": "Quick check: compare the two printed plan-cost rates.",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "Factsheet rates: Regular 1.43%, Direct 0.61%. What is the gap?",
+          "options": [
+            "0.82 percentage points",
+            "0.82% of your money back",
+            "1.43 percentage points"
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "tutor": {
+      "model": "gpt-6-luna",
+      "input_tokens": 35114,
+      "cached_tokens": 14307,
+      "output_tokens": 141,
+      "cost_usd": 0.002294
+    },
+    "tracker": {
+      "model": "gpt-6-luna",
+      "input_tokens": 3777,
+      "cached_tokens": 3774,
+      "output_tokens": 345,
+      "cost_usd": 0.000211
+    },
+    "planner": {
+      "model": "gpt-6-luna",
+      "input_tokens": 0,
+      "cached_tokens": 0,
+      "output_tokens": 0,
+      "cost_usd": 0.0
+    },
+    "estimated": 0.00250481,
+    "uncached": 0.0041321000000000005
+  }
+]

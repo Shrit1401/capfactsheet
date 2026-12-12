@@ -1,0 +1,50 @@
+{
+  "arm": "original",
+  "file": "Kotak_Flexicap_July_2026.pdf",
+  "repeat": 2,
+  "turns": [
+    {
+      "text": "hi! this is Kotak Flexicap Fund, an open-ended equity fund that invests across large, mid and small-cap companies. It aims for long-term capital growth, usually focusing on a few selected sectors—but the factsheet says that goal isn’t guaranteed.\n\nwe’ll go through it together at your pace, and you can ask about anything anytime. neat detail: banks make up 23.07% of its portfolio.\n\nwanna pick a topic, or shall we start with what “flexicap” means?",
+      "calls": [],
+      "seconds": 8.28
+    },
+    {
+      "text": "Totally fair—here’s a useful real-life question: “If I might need this money in three years, how does that compare with the fund’s stated horizon of 5 years and above and its Very High risk label?” It helps someone spot whether the fund’s timeline and risk deserve a closer look.",
+      "calls": [],
+      "seconds": 21.11
+    },
+    {
+      "text": "The factsheet lists AAUM as ₹55,959.24 crore and AUM as ₹56,118.90 crore.\n\nAAUM is the average assets under management over a period; AUM is the assets managed at a particular point in time. The factsheet doesn’t specify the averaging period for AAUM.",
+      "calls": [],
+      "seconds": 11.96
+    },
+    {
+      "text": "The factsheet prints 0.61% for the Direct Plan and 1.43% for the Regular Plan. That’s the Base Expense Ratio—a fund cost—so the listed base cost is lower for Direct. The figures exclude brokerage, transaction costs and related statutory levies. Does that distinction make sense?",
+      "calls": [],
+      "seconds": 12.24
+    },
+    {
+      "text": "Quick one for you 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists the Direct Plan at 0.61% and the Regular Plan at 1.43%. What’s the best beginner-friendly takeaway?",
+            "options": [
+              "Direct’s listed Base Expense Ratio is lower; both figures exclude brokerage, transaction costs and related statutory levies.",
+              "Direct’s 0.61% is a guaranteed yearly return.",
+              "The two plans have identical listed Base Expense Ratios."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 20.48
+    },
+    {
+      "text": "Of course—we’ll leave it there. We covered the fund’s basics, its horizon and risk, and how the Direct and Regular expense ratios differ; we didn’t get to benchmarks or exit load. No need to continue unless you want to another time.",
+      "calls": [],
+      "seconds": 14.24
+    }
+  ]
+}

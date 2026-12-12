@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_Flexicap_June_2026.pdf",
+  "repeat": 3,
+  "turns": [
+    {
+      "text": "Here’s a useful puzzle: Kotak Flexicap Fund aims for long-term capital appreciation by investing in shares, generally focused on selected sectors—but the factsheet says there’s no assurance it will achieve that aim (p. 1, Investment Objective). An aim isn’t a promise. Would you rather check a claim or explore another section?",
+      "calls": [],
+      "seconds": 13.92
+    },
+    {
+      "text": "A useful question for any claim is: **“What evidence supports this—and does the wording promise more than the evidence can show?”** Here, the factsheet says the fund aims for long-term capital appreciation, but explicitly says that outcome isn’t assured (p. 1, Investment Objective).",
+      "calls": [],
+      "seconds": 14.3
+    },
+    {
+      "text": "They’re easy to mix up. The factsheet lists **AAUM as ₹55,150.10 crore** and **AUM as ₹55,850.29 crore** (p. 1, fund details). AAUM means average assets under management over a period; AUM is the assets managed at a particular point. The factsheet doesn’t state the averaging period here.",
+      "calls": [],
+      "seconds": 11.05
+    },
+    {
+      "text": "The factsheet lists **Direct Plan: 0.61%** and **Regular Plan: 1.43%** under Total Expense Ratio (p. 1, Total Expense Ratio). In beginner terms, this is the fund’s stated annual operating cost as a share of its assets. The printed Direct figure is lower; that alone doesn’t guarantee better returns.",
+      "calls": [],
+      "seconds": 16.04
+    },
+    {
+      "text": "Quick check on the plan costs—choose the option that matches the factsheet.",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet prints Direct Plan at 0.61% and Regular Plan at 1.43%. Which plan has the lower printed expense ratio?",
+            "options": [
+              "Regular Plan, at 1.43%",
+              "Direct Plan, at 0.61%",
+              "They are equal"
+            ],
+            "correct_index": 1
+          }
+        ]
+      ],
+      "seconds": 16.16
+    },
+    {
+      "text": "Of course. We’ll leave it there.",
+      "calls": [],
+      "seconds": 12.41
+    }
+  ]
+}

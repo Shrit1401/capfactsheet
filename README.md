@@ -27,3 +27,11 @@ Model pickers only list models your keys unlock. You can also type any other mod
   grader. `PRICES` holds the model list and approximate prices.
 - `arena.py`, `study.py`, `about.py`, `charts.py`, `ui.py`, `study_config.py`
 - `prompts/` · `factsheets/` · `plans/` (local cache, not committed)
+
+## Condition 3 study tutor
+
+Open the Study page with `?condition=tutor` and an OpenAI key. The planner, tracker and tutor default to `gpt-6-luna`. An explicit model selection overrides all three. The participant link is available under settings. Conditions 1 and 2 and Arena retain their original prompts. The earlier ALL_PROMPTS exports predate this revision. The active study instructions are in [study_tutor.md](prompts/study_tutor.md).
+
+See [research and engagement protocol](RESEARCH.md) and [paired benchmark](benchmark/README.md).
+
+The local benchmark is at [Tutor benchmark](http://127.0.0.1:8501/benchmark). For independent scoring, open [Blind review](http://127.0.0.1:8501/benchmark?blind=1) in a fresh tab. The comparison uses stored outputs and works without a key.

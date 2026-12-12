@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_LargeCap_Feb_2026.pdf",
+  "repeat": 3,
+  "turns": [
+    {
+      "text": "We’re looking at Kotak Large Cap Fund. Its stated aim is capital appreciation by investing mainly in large-cap companies—but the factsheet says there’s no assurance that aim will be achieved (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+      "calls": [],
+      "seconds": 6.89
+    },
+    {
+      "text": "Fair—investing can be dull. A useful question beyond class is: **“What could go wrong, and when might I need the money?”** It helps you look for risks and time commitments before trusting a claim. This factsheet labels the scheme “Very High” risk and lists a 5-years-and-above horizon (p. 1, Product Label; Ideal Investments Horizon). You can skip the investing parts.",
+      "calls": [],
+      "seconds": 8.23
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹11,029.07 crore** and **AUM as ₹10,925.23 crore** (p. 1, fund details). AAUM means average assets under management over a period; AUM is assets under management at a particular point. This page gives the figures but doesn’t state the averaging period, so we shouldn’t assume it.",
+      "calls": [],
+      "seconds": 15.85
+    },
+    {
+      "text": "The factsheet prints **Regular Plan: 1.73%** and **Direct Plan: 0.63%** for the Total Expense Ratio (p. 1, Total Expense Ratio). In plain terms, it’s a percentage measure of fund expenses. The Direct figure is **1.10 percentage points lower**; that difference alone doesn’t tell us which plan is right for someone.",
+      "calls": [],
+      "seconds": 8.7
+    },
+    {
+      "text": "Here’s one quick question about the two plan costs.",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists Regular Plan expenses at 1.73% and Direct Plan expenses at 0.63%. What is the difference?",
+            "options": [
+              "Direct is lower by 1.10 percentage points.",
+              "Regular is lower by 1.10 percentage points.",
+              "They are equal because both are percentages."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 20.16
+    },
+    {
+      "text": "Understood. Take care.",
+      "calls": [],
+      "seconds": 11.02
+    }
+  ]
+}

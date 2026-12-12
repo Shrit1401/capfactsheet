@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_LargeCap_Feb_2026.pdf",
+  "repeat": 2,
+  "turns": [
+    {
+      "text": "A useful reading puzzle: Kotak Large Cap Fund aims to generate capital appreciation by investing mainly in large-cap companies, but the factsheet says there’s no assurance it will achieve that aim (p. 1, Investment Objective). Which would you rather do: check a claim against the factsheet, or explore another section?",
+      "calls": [],
+      "seconds": 15.05
+    },
+    {
+      "text": "That makes sense—you’re reading it for class, not because you’re interested in investing. One useful question for any product claim is: **“What evidence supports this, and what does it not guarantee?”** Here, the fund’s aim is stated, but the factsheet says achieving it isn’t assured (p. 1, Investment Objective). You can skip the investing parts.",
+      "calls": [],
+      "seconds": 10.67
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹11,029.07 crore** and **AUM as ₹10,925.23 crore** (p. 1, fund details). AAUM means average assets under management over a period; AUM is the assets managed at a particular point. This factsheet doesn’t specify the AAUM averaging period.",
+      "calls": [],
+      "seconds": 9.32
+    },
+    {
+      "text": "The factsheet lists the **Regular Plan expense ratio as 1.73%** and the **Direct Plan as 0.63%** (p. 1, Total Expense Ratio). In beginner terms, this is a fund’s stated operating cost as a percentage. The Direct Plan’s listed ratio is lower; the factsheet notes plans have different expense structures (p. 2, Scheme Performances).",
+      "calls": [],
+      "seconds": 16.98
+    },
+    {
+      "text": "Quick check on the plan costs—choose the option that matches the lower figure.",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists Regular Plan at 1.73% and Direct Plan at 0.63%. Which has the lower listed expense ratio?",
+            "options": [
+              "Regular Plan",
+              "Direct Plan",
+              "They are equal"
+            ],
+            "correct_index": 1
+          }
+        ]
+      ],
+      "seconds": 18.4
+    },
+    {
+      "text": "Understood. We’ll leave it there.",
+      "calls": [],
+      "seconds": 13.88
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "arm": "original",
+  "file": "Kotak_Flexicap_July_2026.pdf",
+  "repeat": 3,
+  "turns": [
+    {
+      "text": "Hi! We’re looking at Kotak Flexicap Fund, an open-ended equity fund that can invest across large, mid and small companies. It aims for long-term capital growth, but the factsheet is clear that this isn’t guaranteed.\n\nWe’ll go through it together at your pace, and you can ask anything anytime. One interesting detail: 23.07% of its assets are in banks.\n\nWanna pick a topic, or shall we start with what this fund is trying to do?",
+      "calls": [],
+      "seconds": 7.57
+    },
+    {
+      "text": "Totally fair 😄 A useful real-life question is: “What’s the risk level, and how long does the factsheet say I should be prepared to stay invested?”\n\nFor this fund, it says “Very High” risk and an ideal horizon of 5 years & above. That’s a handy pair to check in any factsheet.",
+      "calls": [],
+      "seconds": 20.29
+    },
+    {
+      "text": "AAUM is ₹55,959.24 crore, and AUM is ₹56,118.90 crore. AAUM means average assets under management over a period; AUM is the assets managed at a particular reporting point. Here, the factsheet lists both, but doesn’t specify the averaging period for AAUM.",
+      "calls": [],
+      "seconds": 14.82
+    },
+    {
+      "text": "The factsheet lists Direct at 0.61% and Regular at 1.43%—a difference of 0.82 percentage points. Think of the expense ratio as the fund’s stated running-cost rate; the printed Direct rate is lower.\n\nSmall caveat: these are Base Expense Ratios, and the factsheet says they exclude brokerage, transaction costs and related statutory levies. Does that difference make sense?",
+      "calls": [],
+      "seconds": 11.12
+    },
+    {
+      "text": "Quick one for you 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "Which statement matches the expense ratios printed in the factsheet?",
+            "options": [
+              "Direct is 0.61% and Regular is 1.43%; these are Base Expense Ratios that exclude some costs.",
+              "Direct is 1.43% and Regular is 0.61%; these include every fund cost.",
+              "Both plans are 0.61%, but Regular has a separate 1.43% exit fee."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 22.14
+    },
+    {
+      "text": "Of course, we’ll leave it there. Today we covered the fund’s goal, risk and horizon, sector mix, and plan costs; we can pick up another time if you feel like it.",
+      "calls": [],
+      "seconds": 15.8
+    }
+  ]
+}

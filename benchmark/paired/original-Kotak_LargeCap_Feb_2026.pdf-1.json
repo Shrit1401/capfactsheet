@@ -1,0 +1,50 @@
+{
+  "arm": "original",
+  "file": "Kotak_LargeCap_Feb_2026.pdf",
+  "repeat": 1,
+  "turns": [
+    {
+      "text": "hi! we’re looking at Kotak Large Cap Fund, an open-ended equity fund that invests mostly in large-company stocks. Its aim is long-term capital growth, but the factsheet says that isn’t guaranteed.\n\nwe can go through it together at your pace, and you can ask anything anytime. One eye-catching detail: the factsheet marks the scheme’s risk as Very High.\n\nwanna pick a topic, or shall we start with what “large cap” means?",
+      "calls": [],
+      "seconds": 8.5
+    },
+    {
+      "text": "Totally fair. A useful real-world question is: “How risky is this fund, and how long does the factsheet suggest staying invested?” For this one, it says Very High risk and an ideal horizon of 5 years & above—useful facts to notice, not a personal recommendation.",
+      "calls": [],
+      "seconds": 14.22
+    },
+    {
+      "text": "The factsheet lists AAUM as ₹11,029.07 crore and AUM as ₹10,925.23 crore. AAUM is the average assets managed over a period; AUM is the assets managed at a particular point. This factsheet doesn’t state the averaging period—does that distinction help?",
+      "calls": [],
+      "seconds": 10.03
+    },
+    {
+      "text": "The factsheet lists the expense ratio as 1.73% for Regular and 0.63% for Direct—a gap of 1.10 percentage points. It’s an ongoing fund-running cost, like a small fee that can reduce what stays invested over time.\n\nIn simple terms, the plans have different expense structures; this percentage isn’t a separate bill added to every transaction. Does that make the difference clearer?",
+      "calls": [],
+      "seconds": 11.67
+    },
+    {
+      "text": "Quick one for you 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists Regular at 1.73% and Direct at 0.63%. Which plan has the lower expense ratio?",
+            "options": [
+              "Direct Plan",
+              "Regular Plan",
+              "They’re the same"
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 17.67
+    },
+    {
+      "text": "Of course, we’ll leave it there. Today we covered the fund’s basic aim and the difference between its Regular and Direct expense ratios; there’s plenty more in the factsheet if you ever want to pick it up again.",
+      "calls": [],
+      "seconds": 7.83
+    }
+  ]
+}

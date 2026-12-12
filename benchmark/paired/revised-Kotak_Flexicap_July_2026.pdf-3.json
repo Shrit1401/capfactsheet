@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_Flexicap_July_2026.pdf",
+  "repeat": 3,
+  "turns": [
+    {
+      "text": "Kotak Flexicap Fund says it aims for long-term capital growth by investing in shares and related securities, generally focusing on selected sectors. But it also says achieving that aim is not assured—a goal is not a promise (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+      "calls": [],
+      "seconds": 10.44
+    },
+    {
+      "text": "A useful question outside class is: **“What could this cost me, what risks could I face, and what rules apply if I need my money back?”** It works for many financial products. This factsheet, for example, lists a “Very High” risk label, plan-specific expense ratios, and exit-load rules (p. 1, Product Label; Expense Ratio; Load Structure).",
+      "calls": [],
+      "seconds": 14.41
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹55,959.24 crore** and **AUM as ₹56,118.90 crore** (p. 1, fund details). AUM is assets at a point in time; AAUM is average assets over a period. The factsheet doesn’t specify that averaging period.",
+      "calls": [],
+      "seconds": 13.01
+    },
+    {
+      "text": "The factsheet prints a Base Expense Ratio of **0.61% for Direct** and **1.43% for Regular** (p. 1, Expense Ratio). In beginner terms, it’s a recurring cost associated with the plan; here, the Direct figure is lower. These figures exclude brokerage, transaction costs and related statutory levies (p. 1, Expense Ratio footnote).",
+      "calls": [],
+      "seconds": 13.16
+    },
+    {
+      "text": "Try this one 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "A classmate says the factsheet’s Direct plan cost is higher than Regular. Which reading is supported?",
+            "options": [
+              "Direct is 0.61%, below Regular at 1.43%; both figures exclude brokerage and transaction costs.",
+              "Direct is 1.43%, above Regular at 0.61%; these figures include every cost.",
+              "The plans have the same cost because both figures exclude some costs."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 12.1
+    },
+    {
+      "text": "Understood. We’ll leave it there.",
+      "calls": [],
+      "seconds": 9.25
+    }
+  ]
+}

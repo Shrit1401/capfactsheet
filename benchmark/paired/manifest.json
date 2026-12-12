@@ -1,0 +1,107 @@
+{
+  "model": "gpt-6-luna",
+  "jobs": [
+    [
+      "revised",
+      "Kotak_Flexicap_June_2026.pdf",
+      3
+    ],
+    [
+      "revised",
+      "Kotak_Flexicap_July_2026.pdf",
+      2
+    ],
+    [
+      "original",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      3
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_July_2026.pdf",
+      1
+    ],
+    [
+      "revised",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      2
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_June_2026.pdf",
+      3
+    ],
+    [
+      "revised",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      1
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_June_2026.pdf",
+      2
+    ],
+    [
+      "revised",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      3
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_July_2026.pdf",
+      3
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_July_2026.pdf",
+      2
+    ],
+    [
+      "revised",
+      "Kotak_Flexicap_June_2026.pdf",
+      2
+    ],
+    [
+      "original",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      1
+    ],
+    [
+      "original",
+      "Kotak_Flexicap_June_2026.pdf",
+      1
+    ],
+    [
+      "revised",
+      "Kotak_Flexicap_June_2026.pdf",
+      1
+    ],
+    [
+      "revised",
+      "Kotak_Flexicap_July_2026.pdf",
+      3
+    ],
+    [
+      "revised",
+      "Kotak_Flexicap_July_2026.pdf",
+      1
+    ],
+    [
+      "original",
+      "Kotak_LargeCap_Feb_2026.pdf",
+      2
+    ]
+  ],
+  "hashes": {
+    "prompts/tutor_friend.md": "3a331a1b49225d002ffb4c601b7a34c8ff907e378d4f79523502c5775008dd81",
+    "prompts/study_tutor.md": "03f1ebbc7ebad686354395e3662dfed36808767d50b176f5ce5b0860ac7da67a",
+    "benchmark/protocol.py": "1fe03ab791c4a0ef2a9ce53e676eedeb209a1edd972be32362d76dd869975de9",
+    "benchmark/collect.py": "2264bf50ecb3469894c46f72d491c4edcd415d9e8320c71343c44171132081de",
+    "tutor_engine.py": "6ef9ecb08bfe3669dc03094d9d607d66c263020f7a4160f8c991f1bc2e331a8d",
+    "prompts/tracker.md": "bc9196b90ca0652c628d539efcf31f58452221ac494f61c24aa65a6075e2dc72",
+    "prompts/planner.md": "a1274d011d4fca5f04003eca102721a7d49424e70041b62a4ee0e2b874ec0493",
+    "factsheets/Kotak_Flexicap_July_2026.pdf": "f8b2a53730a3e8878d28ac6df451c1c4f857b57547251eb3c095c929f4eba744",
+    "factsheets/Kotak_Flexicap_June_2026.pdf": "2f852dbc38ed0f00c6097208805b516aa4cff6eee0e3989b8d0b6a8988c43117",
+    "factsheets/Kotak_LargeCap_Feb_2026.pdf": "8da878d6a4c9a23b5540fb2852c05ce6ca2c52c038b2f53f891a06ab665671cc"
+  }
+}
