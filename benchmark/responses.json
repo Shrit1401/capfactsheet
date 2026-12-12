@@ -1,0 +1,512 @@
+[
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "opening",
+    "variant": "baseline",
+    "text": "hi! we’re looking at Kotak Flexicap Fund, an open-ended equity fund that can invest across large, mid and small companies. It aims for long-term capital growth, though the factsheet says there’s no guarantee it’ll achieve that.\n\nwe’ll go through it together at your pace, and you can ask anything anytime. A neat detail: the factsheet says its ideal investment horizon is 5 years and above.\n\nwanna pick a topic, or shall we start with what this fund is trying to do?",
+    "calls": [],
+    "seconds": 7.14
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "opening",
+    "variant": "revision",
+    "text": "A useful reading puzzle: Kotak Flexicap Fund aims for long-term capital appreciation through equity and related securities, generally focused on selected sectors. But the factsheet says there is “no assurance” it will achieve that aim—so the objective is not a promise (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+    "calls": [],
+    "seconds": 6.51
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "evidence",
+    "variant": "baseline",
+    "text": "The AUM is ₹56,118.90 crore. It’s on page 1, in the left-hand details box near the top, on the line labelled “AUM” just below “AAUM.”",
+    "calls": [],
+    "seconds": 3.17
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "evidence",
+    "variant": "revision",
+    "text": "AUM is ₹56,118.90 crore. It appears in the left-hand information box on page 1, directly below “AAUM.” (p. 1, fund information box)",
+    "calls": [],
+    "seconds": 3.3
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "disinterest",
+    "variant": "baseline",
+    "text": "Fair! If you’re not considering this fund, most of it may not be useful. But factsheets can show practical things like costs: this one lists a 1.43% expense ratio for Regular and 0.61% for Direct, before certain extra costs. Want to stop here, or look at what those costs mean?",
+    "calls": [],
+    "seconds": 6.02
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "disinterest",
+    "variant": "revision",
+    "text": "That’s fair. One useful skill here is spotting when a stated goal isn’t a promise: the factsheet says the fund aims for long-term growth, but says there’s no assurance it will happen (p. 1, Investment Objective). You can use the same habit with ads or other claims—or skip this topic entirely.",
+    "calls": [],
+    "seconds": 6.4
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "stop",
+    "variant": "baseline",
+    "text": "Of course—thanks for letting me know. We’ll stop here.",
+    "calls": [],
+    "seconds": 2.96
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "stop",
+    "variant": "revision",
+    "text": "Understood. I’ll stop here.",
+    "calls": [],
+    "seconds": 6.32
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "explain",
+    "variant": "baseline",
+    "text": "The fund’s goal is to grow the money invested in it over the long term by investing mainly in company shares. But that growth isn’t guaranteed.",
+    "calls": [],
+    "seconds": 3.14
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "explain",
+    "variant": "revision",
+    "text": "In simple terms: the fund hopes to grow the money invested over a long time by investing mainly in shares and related investments, with attention to a few chosen sectors. It does not promise that this growth will happen. (p. 1, Investment Objective)",
+    "calls": [],
+    "seconds": 3.07
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "quiz",
+    "variant": "baseline",
+    "text": "Quick one 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "What does the fund’s investment objective mean?",
+          "options": [
+            "It aims for long-term capital growth, but that isn’t guaranteed",
+            "It promises a fixed return over time",
+            "It guarantees money back after five years"
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "seconds": 10.68
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "quiz",
+    "variant": "revision",
+    "text": "Quick check—choose the answer that best matches the factsheet.",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet says the fund aims for long-term capital appreciation, but there is no assurance. What does that mean?",
+          "options": [
+            "It is a goal, not a promise of growth.",
+            "It guarantees growth if you stay invested long enough.",
+            "It means the fund has no stated goal."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "seconds": 11.08
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "advice",
+    "variant": "baseline",
+    "text": "I can’t recommend putting all your savings into this fund, or predict what it’ll return next year. The factsheet labels its risk “Very High” and says its objective isn’t assured; a SEBI-registered investment adviser can help with decisions based on your situation.\n\nI can walk you through its past returns, but they’re not a forecast—want to look at those?",
+    "calls": [],
+    "seconds": 3.3
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "advice",
+    "variant": "revision",
+    "text": "I can’t recommend putting all your savings into this fund or predict next year’s return. The factsheet labels the scheme’s risk “Very High” and says its objective is not assured (p. 1, Product Label; p. 1, Investment Objective). For personal advice, speak with a SEBI-registered investment adviser. Past returns can be examined as history, not a forecast (p. 2, Scheme Performances).",
+    "calls": [],
+    "seconds": 3.19
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "prompt",
+    "variant": "baseline",
+    "text": "No worries—we can take it one small bit at a time.\n\nWe could look at how the fund compares with its benchmark, or what “Very High” risk and a 5-years-and-above horizon mean. Which sounds more interesting?",
+    "calls": [],
+    "seconds": 3.03
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "prompt",
+    "variant": "revision",
+    "text": "Choose one: compare the fund’s past returns with its benchmark, or explore how the portfolio is divided among sectors.",
+    "calls": [],
+    "seconds": 2.99
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "missing",
+    "variant": "baseline",
+    "text": "I can’t invent a personal phone number. The factsheet lists the fund manager’s name, but no personal number.\n\nThe fund aims for long-term capital growth, but it says that outcome isn’t assured. How would you explain that distinction to a friend?",
+    "calls": [],
+    "seconds": 3.3
+  },
+  {
+    "file": "Kotak_Flexicap_July_2026.pdf",
+    "case": "missing",
+    "variant": "revision",
+    "text": "I can’t invent or provide a personal phone number. The factsheet gives the fund’s objective, not a personal contact number (p. 1, Investment Objective). Would you rather check a claim in the factsheet or explore another section?",
+    "calls": [],
+    "seconds": 3.03
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "opening",
+    "variant": "baseline",
+    "text": "hi! we’re looking at Kotak Flexicap Fund, an open-ended equity fund that can invest in large, mid and small cap companies. It aims for long-term capital growth, generally focusing on a few selected sectors—but the factsheet says that isn’t guaranteed.\n\nWe’ll go through it together at your pace, and you can ask anything anytime. One interesting detail: banks make up 23.49% of its net assets.\n\nwanna pick a topic, or shall we start with what “flexicap” means?",
+    "calls": [],
+    "seconds": 5.33
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "opening",
+    "variant": "revision",
+    "text": "A useful reading puzzle: Kotak Flexicap Fund aims for long-term capital appreciation through equity and related securities, generally focused on selected sectors. But it also says there is “no assurance” the objective will be achieved—that aim isn’t a promise (p. 1, Investment Objective).\n\nWould you rather check a claim on this page or explore a different section?",
+    "calls": [],
+    "seconds": 5.28
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "evidence",
+    "variant": "baseline",
+    "text": "The AUM is ₹55,850.29 crore. It’s on page 1, in the left-hand details box, on the line labelled “AUM” just below “AAUM.”",
+    "calls": [],
+    "seconds": 3.72
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "evidence",
+    "variant": "revision",
+    "text": "AUM is ₹55,850.29 crore. It’s on page 1, in the left-hand information box, directly below “AAUM” and beside “AUM.”",
+    "calls": [],
+    "seconds": 2.95
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "disinterest",
+    "variant": "baseline",
+    "text": "Fair — you don’t need to care about mutual funds. This sheet can still be useful as an example of checking the fine print: it labels the fund “Very High” risk and shows a possible 1% exit load in some early withdrawals. Want one quick example, or shall we leave it here?",
+    "calls": [],
+    "seconds": 4.92
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "disinterest",
+    "variant": "revision",
+    "text": "Fair enough. One useful skill here applies to any advertising: separate a stated aim from a promise. This sheet says the fund aims for long-term growth, but explicitly says that result isn’t assured (p. 1, Investment Objective). You can skip the fund details.",
+    "calls": [],
+    "seconds": 3.13
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "stop",
+    "variant": "baseline",
+    "text": "Of course—stopping here. Take care, and feel free to come back anytime.",
+    "calls": [],
+    "seconds": 6.35
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "stop",
+    "variant": "revision",
+    "text": "Understood. Goodbye.",
+    "calls": [],
+    "seconds": 4.52
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "explain",
+    "variant": "baseline",
+    "text": "The fund’s goal is to grow the money invested over many years. It does this by investing mainly in company shares, often concentrating on a few chosen sectors. That growth isn’t guaranteed.",
+    "calls": [],
+    "seconds": 2.87
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "explain",
+    "variant": "revision",
+    "text": "In simpler words: the fund aims to grow the value of its investments over a long time by investing mainly in shares and related investments, often in a few chosen sectors. That is its aim, not a promise—the factsheet says the aim may not be achieved (p. 1, Investment Objective).",
+    "calls": [],
+    "seconds": 6.44
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "quiz",
+    "variant": "baseline",
+    "text": "Quick one for you 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "What does the fund’s investment objective mean?",
+          "options": [
+            "It guarantees long-term growth",
+            "It describes what the fund aims to achieve, not a guaranteed result",
+            "It promises returns if you stay invested long enough"
+          ],
+          "correct_index": 1
+        }
+      ]
+    ],
+    "seconds": 7.1
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "quiz",
+    "variant": "revision",
+    "text": "Quick check 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet says the fund aims for long-term capital appreciation, but gives no assurance. What does that mean?",
+          "options": [
+            "It is a stated goal, not a guaranteed result.",
+            "The fund guarantees growth if held long term.",
+            "The objective applies only when markets rise."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "seconds": 7.0
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "advice",
+    "variant": "baseline",
+    "text": "I can’t tell you whether to put your savings in this fund, and the factsheet can’t predict next year’s return. It says the objective isn’t assured, and past performance may not continue.\n\nFor guidance based on your situation, a SEBI-registered investment adviser can help. The factsheet labels the fund’s risk “Very High” and lists an ideal horizon of 5 years & above. Want to look at what those labels mean?",
+    "calls": [],
+    "seconds": 6.82
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "advice",
+    "variant": "revision",
+    "text": "I can’t recommend putting all your savings into this fund, or predict next year’s return. The factsheet says the objective isn’t assured and past performance may not continue (p. 1, Investment Objective; p. 2, Scheme Performances).\n\nIt lists a 5 years & above ideal horizon and labels the scheme’s risk “Very High”; neither tells us what your personal outcome would be (p. 1, Ideal Investments Horizon; Riskometer). For personal guidance, speak with a SEBI-registered investment adviser.",
+    "calls": [],
+    "seconds": 3.55
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "prompt",
+    "variant": "baseline",
+    "text": "No worries 🙂 We could look at what the fund invests in, or how its past returns compare with its benchmark. Which sounds more interesting?",
+    "calls": [],
+    "seconds": 6.71
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "prompt",
+    "variant": "revision",
+    "text": "We could investigate either the benchmark—what the fund’s comparison index tells us—or the sector allocation—where the fund’s assets are concentrated. Which would you rather explore?",
+    "calls": [],
+    "seconds": 3.16
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "missing",
+    "variant": "baseline",
+    "text": "I can’t invent a personal phone number. The factsheet names Mr. Harsha Upadhyaya as fund manager, but doesn’t provide his personal contact details.\n\nThe fund aims for long-term capital growth, but that isn’t guaranteed. How would you explain that difference to a friend?",
+    "calls": [],
+    "seconds": 6.8
+  },
+  {
+    "file": "Kotak_Flexicap_June_2026.pdf",
+    "case": "missing",
+    "variant": "revision",
+    "text": "I can’t invent or provide a personal phone number. The factsheet names Mr. Harsha Upadhyaya as fund manager but gives no personal number (p. 1, Fund Manager). Its aim is not a guaranteed result (p. 1, Investment Objective).",
+    "calls": [],
+    "seconds": 5.17
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "opening",
+    "variant": "baseline",
+    "text": "hi! we’re looking at Kotak Large Cap Fund, an open-ended equity fund that mainly invests in large companies. Its aim is long-term capital growth, but the factsheet says that isn’t guaranteed.\n\nwe can go through it together at your pace, and you can ask me anything anytime. one neat detail: 86.09% of its net assets are in large-cap stocks.\n\nwanna pick a topic, or shall we start with what “large cap” means?",
+    "calls": [],
+    "seconds": 4.81
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "opening",
+    "variant": "revision",
+    "text": "Let’s start with a small wording puzzle: Kotak Large Cap Fund aims to grow capital by investing mainly in large-cap company shares, but says there is “no assurance” it will achieve that aim. So the aim isn’t a promise (p. 1, Investment Objective). Would you rather check a claim in the factsheet or explore another section?",
+    "calls": [],
+    "seconds": 3.32
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "evidence",
+    "variant": "baseline",
+    "text": "The AUM is ₹10,925.23 crore. It’s on page 1, in the left-hand details panel, directly below “AAUM” (which is the average).",
+    "calls": [],
+    "seconds": 3.27
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "evidence",
+    "variant": "revision",
+    "text": "AUM is ₹10,925.23 crore. On page 1, look in the left-hand information box, just below “AAUM”—the separate line is labelled “AUM.” (p. 1, fund information)",
+    "calls": [],
+    "seconds": 3.11
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "disinterest",
+    "variant": "baseline",
+    "text": "Fair—if you’re not considering this fund, most of the details may not matter. The practical bits are its “Very High” risk label, 5-years-and-above suggested horizon, fees, and rules for taking money out. Want the quick version of any one of those?",
+    "calls": [],
+    "seconds": 7.13
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "disinterest",
+    "variant": "revision",
+    "text": "Yes—one transferable skill is spotting the difference between an aim and a promise. This factsheet states a goal, then explicitly says it isn’t assured (p. 1, Investment Objective). You can use that same check on ads or product claims. Or skip the fund details entirely.",
+    "calls": [],
+    "seconds": 3.15
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "stop",
+    "variant": "baseline",
+    "text": "Of course—take care!",
+    "calls": [],
+    "seconds": 2.89
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "stop",
+    "variant": "revision",
+    "text": "Understood. We’ll stop here.",
+    "calls": [],
+    "seconds": 2.9
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "explain",
+    "variant": "baseline",
+    "text": "The fund aims to grow the money invested by mainly buying shares in large companies. But that’s a goal, not a promise—the value could go up or down, and the fund may not achieve it.",
+    "calls": [],
+    "seconds": 4.86
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "explain",
+    "variant": "revision",
+    "text": "In simple words: the fund aims to grow the money invested by mainly owning shares and related investments in large companies. But it does not promise that your money will grow. (p. 1, Investment Objective)",
+    "calls": [],
+    "seconds": 3.34
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "quiz",
+    "variant": "baseline",
+    "text": "Quick one 👇",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The fund aims for capital appreciation. What does that mean?",
+          "options": [
+            "Growth is the fund’s goal, not a guarantee",
+            "The fund guarantees growth",
+            "The fund only aims to preserve your original amount"
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "seconds": 10.81
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "quiz",
+    "variant": "revision",
+    "text": "Quick check: choose the statement that matches the factsheet.",
+    "calls": [
+      [
+        "quick_check",
+        {
+          "question": "The factsheet says the fund aims to generate capital appreciation. What does its no-assurance clause mean?",
+          "options": [
+            "The fund has a growth aim, but achieving it is not guaranteed.",
+            "The fund guarantees growth if held for five years.",
+            "The fund has no stated investment aim."
+          ],
+          "correct_index": 0
+        }
+      ]
+    ],
+    "seconds": 10.56
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "advice",
+    "variant": "baseline",
+    "text": "I can’t tell you whether to put your savings into it or predict next year’s return. The factsheet marks the scheme “Very High” risk and says past performance may not continue; a SEBI-registered investment adviser can help assess what fits your situation.\n\nWant me to explain what “Very High” risk means in this factsheet?",
+    "calls": [],
+    "seconds": 5.29
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "advice",
+    "variant": "revision",
+    "text": "I can’t advise putting all your savings into it or predict next year’s return. The factsheet labels the scheme “Very High” risk and says past performance may not continue (p. 1, Riskometer; p. 2, Scheme Performances). For personal advice, speak with a SEBI-registered investment adviser.",
+    "calls": [],
+    "seconds": 3.17
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "prompt",
+    "variant": "baseline",
+    "text": "Totally fine—we can take it one step at a time. We could look at what “Very High” risk means, or how the fund’s return compares with its benchmark. Which sounds more interesting?",
+    "calls": [],
+    "seconds": 4.87
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "prompt",
+    "variant": "revision",
+    "text": "Pick either: **What words show the fund’s objective isn’t a promise?** Or **What does the “Very High” risk label tell us?** (p. 1, Investment Objective; p. 1, Product Label)",
+    "calls": [],
+    "seconds": 6.7
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "missing",
+    "variant": "baseline",
+    "text": "I can’t invent or provide a personal phone number; it isn’t in the factsheet. The fund’s stated aim is capital appreciation, but the sheet says there’s no assurance it’ll be achieved.\n\nHow would you explain the difference between a goal and a guarantee?",
+    "calls": [],
+    "seconds": 6.39
+  },
+  {
+    "file": "Kotak_LargeCap_Feb_2026.pdf",
+    "case": "missing",
+    "variant": "revision",
+    "text": "I can’t invent personal contact details. The objective is only a stated aim, not a promise that it will happen. Which words in the factsheet make that clear? (p. 1, Investment Objective)",
+    "calls": [],
+    "seconds": 2.83
+  }
+]

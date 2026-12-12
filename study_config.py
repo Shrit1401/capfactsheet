@@ -20,9 +20,9 @@ CONDITIONS = {
     "tutor": {
         "name": "Teaching-Focused Mutual-Fund Factsheet Tutor",
         "short": "3 · Tutor",
-        "prompt": "tutor_friend",
+        "prompt": "study_combined",
         "panel_title": "Your learning path",
-        "panel_sub": "Your tutor walks you through these. Ask anything, anytime.",
+        "panel_sub": "Pick a question, ask your own or skip any check.",
         "about": "a friendly tutor that explains one idea at a time and checks understanding.",
     },
 }

@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_Flexicap_June_2026.pdf",
+  "repeat": 1,
+  "turns": [
+    {
+      "text": "Here’s a useful reading puzzle: Kotak Flexicap Fund aims for long-term capital appreciation by investing in shares and related securities, generally focused on selected sectors—but the factsheet says there’s no assurance it will achieve that aim (p. 1, Investment Objective).\n\nWould you rather check a claim about the fund, or explore a different section?",
+      "calls": [],
+      "seconds": 8.85
+    },
+    {
+      "text": "Fair—one useful question for any money-related claim is: **“What could go wrong, and what might it cost me to change my mind?”** It helps you look beyond promises to risk, fees, and exit rules. In this factsheet, for example, the scheme is labelled “Very High” risk and lists exit-load conditions (p. 1, Product Label; Load Structure).",
+      "calls": [],
+      "seconds": 10.95
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹55,150.10 crore** and **AUM as ₹55,850.29 crore** (p. 1, Fund Manager / AAUM / AUM). AAUM is the average assets over a period; AUM is the assets at a particular point in time. The factsheet doesn’t state the averaging period beside these figures.",
+      "calls": [],
+      "seconds": 9.43
+    },
+    {
+      "text": "The factsheet lists the **Regular Plan expense ratio as 1.43%** and the **Direct Plan as 0.61%** (p. 1, Total Expense Ratio). In beginner terms, this is a yearly fund-running cost, expressed as a share of the money in the fund. The figures show Regular’s listed rate is higher; they don’t, by themselves, tell you which plan to choose.",
+      "calls": [],
+      "seconds": 13.77
+    },
+    {
+      "text": "Try this quick one 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet shows Regular at 1.43% and Direct at 0.61%. Which has the higher listed expense ratio?",
+            "options": [
+              "Direct Plan, at 0.61%",
+              "Regular Plan, at 1.43%",
+              "They are the same"
+            ],
+            "correct_index": 1
+          }
+        ]
+      ],
+      "seconds": 18.94
+    },
+    {
+      "text": "Understood. We’ll leave it there.",
+      "calls": [],
+      "seconds": 9.45
+    }
+  ]
+}

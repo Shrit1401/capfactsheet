@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_Flexicap_July_2026.pdf",
+  "repeat": 2,
+  "turns": [
+    {
+      "text": "We’re looking at Kotak Flexicap Fund. It aims for long-term capital growth through shares and related investments, generally focused on selected sectors—but the factsheet says there is no assurance it will achieve that aim (p. 1, Investment Objective).\n\nWould you rather check a claim in the factsheet or explore a different section?",
+      "calls": [],
+      "seconds": 10.32
+    },
+    {
+      "text": "Fair enough—you can use this question with adverts too: **“What evidence supports this claim, and what important caveat is missing?”** The factsheet’s objective says “long-term capital appreciation,” but adds that achieving it is not assured (p. 1, Investment Objective).",
+      "calls": [],
+      "seconds": 8.64
+    },
+    {
+      "text": "The factsheet lists **AAUM as ₹55,959.24 crore** and **AUM as ₹56,118.90 crore** (p. 1, fund details). AAUM means average assets under management over a period; AUM is the fund’s assets under management at a point in time. The factsheet doesn’t state the averaging period here.",
+      "calls": [],
+      "seconds": 10.9
+    },
+    {
+      "text": "The printed expense ratios are **0.61% for Direct** and **1.43% for Regular** (p. 1, Expense Ratio). In simple terms, this is a yearly fund-cost rate, not a return. These are Base Expense Ratios; the factsheet says they exclude brokerage, transaction costs and related statutory levies (p. 1, Expense Ratio footnote).",
+      "calls": [],
+      "seconds": 17.08
+    },
+    {
+      "text": "Try this one 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists Base Expense Ratios of 0.61% for Direct and 1.43% for Regular. Which reading is correct?",
+            "options": [
+              "Direct’s listed rate is lower; both figures are cost rates, not returns.",
+              "Regular’s listed rate is lower; the percentages show investment returns.",
+              "The rates are equal; they show how much the fund earned."
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 12.99
+    },
+    {
+      "text": "Of course. We’ll leave it here for today.",
+      "calls": [],
+      "seconds": 9.89
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "arm": "original",
+  "file": "Kotak_LargeCap_Feb_2026.pdf",
+  "repeat": 3,
+  "turns": [
+    {
+      "text": "hi! this is Kotak Large Cap Fund, an open-ended equity fund that invests mostly in large-company shares. Its aim is long-term capital growth, though the factsheet says that isn’t guaranteed.\n\nwe’ll go through the factsheet together at your pace, and you can ask anything anytime. One interesting detail: 86.09% of its net assets were in large-cap stocks.\n\nwanna pick a topic, or shall we start with what “large cap” means?",
+      "calls": [],
+      "seconds": 12.18
+    },
+    {
+      "text": "Totally fair—investing can feel dry. A useful real-world question is: “What could make me lose money, and how long might I need to stay invested?” This factsheet labels the fund Very High risk and gives an ideal horizon of 5 years and above.",
+      "calls": [],
+      "seconds": 13.38
+    },
+    {
+      "text": "The factsheet lists AAUM as ₹11,029.07 crore and AUM as ₹10,925.23 crore. AUM is the fund’s assets under management; AAUM means average assets under management. The factsheet doesn’t specify the averaging period.",
+      "calls": [],
+      "seconds": 12.86
+    },
+    {
+      "text": "The factsheet lists a 0.63% expense ratio for the Direct Plan and 1.73% for the Regular Plan—a difference of 1.10 percentage points.\n\nThink of it as an ongoing running cost for managing the fund, like a small service charge that affects what remains in the fund over time. Want me to explain what “Direct” and “Regular” mean here?",
+      "calls": [],
+      "seconds": 13.67
+    },
+    {
+      "text": "Quick one for you 👇",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "Which plan has the lower expense ratio in this factsheet?",
+            "options": [
+              "Direct Plan: 0.63%",
+              "Regular Plan: 1.73%",
+              "They’re both 1.73%"
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 14.26
+    },
+    {
+      "text": "Sure, we’ll leave it there. We covered the fund basics, its asset figures, and plan costs; we didn’t get to the benchmark.",
+      "calls": [],
+      "seconds": 12.17
+    }
+  ]
+}

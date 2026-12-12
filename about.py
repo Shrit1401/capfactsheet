@@ -111,8 +111,8 @@ with c3:
 st.markdown("")
 st.markdown("##### How the tutor works: three AI helpers, one conversation")
 st.markdown(
-    "Google's AMIE research (*Nature*, 2026) showed that a great AI conversation isn't just one clever prompt. "
-    "It splits the work: one part thinks slowly and prepares, one part talks quickly and warmly. We did the same."
+    "Condition 3 defaults to GPT-6 Luna for planning, tracking and tutoring. "
+    "The researcher can change the model for all three roles."
 )
 st.graphviz_chart("""
 digraph G {
@@ -146,56 +146,15 @@ with c3:
                  "Uses the PDF and both sets of notes to reply in a few short, friendly messages. "
                  "This is the part we compare across AI models.")
 
-# ---------------------------------------------------------------- what it sounds like
-st.markdown("")
-st.markdown("##### What it sounds like: from brochure to texting a friend")
-left, right = st.columns(2)
-with left:
-    st.caption("BEFORE — an early reply (real output)")
-    with st.chat_message("assistant", avatar="🧑‍🏫"):
-        st.markdown(
-            "Hi! We're looking at the **Kotak Flexicap Fund** (a **flexicap** mutual fund / dynamic equity scheme). "
-            "In simple terms, it aims for **long-term capital appreciation** by investing across **large, mid, and "
-            "small cap** stocks, and it often leans toward **a few selected sectors**.\n\n"
-            "We'll go through what it invests in, its benchmark, sector/market-cap mix, costs like expense ratio, "
-            "and the key risks/costs like exit load—at your pace. What do you want to start with: **what the fund "
-            "is trying to do (objective)**, or **how it invests (sector + market-cap)**?"
-        )
-with right:
-    st.caption("AFTER — the style we now ask for")
-    with st.chat_message("assistant", avatar="🧑‍🏫"):
-        st.markdown(
-            "hey! 👋 so this is the Kotak Flexicap Fund. it can buy companies of any size, big, mid or small, "
-            "and it's trying to grow money over the long run\n\n"
-            "fun bit: almost a quarter of it is in banks 👀\n\n"
-            "wanna pick a topic, or shall we start with what it's actually trying to do?"
-        )
-    with st.chat_message("user", avatar="🙂"):
-        st.markdown("what's a benchmark")
-    with st.chat_message("assistant", avatar="🧑‍🏫"):
-        st.markdown(
-            "it's basically the fund's report card 📊\n\n"
-            "this one is compared with the Nifty 500 TRI, a big group of 500 Indian companies. "
-            "beat it, and the manager earned their fee\n\n"
-            "make sense, or want an example?"
-        )
-st.caption("The 'after' messages show the target style written into the prompt; real replies vary by model.")
+st.markdown("##### When a reader has little interest in funds")
+with st.chat_message("user"):
+    st.write("I don’t care about mutual funds. Is there anything useful here for me?")
+with st.chat_message("assistant"):
+    st.write("Try the same trick you might use with an ad. The goal is growth, but the words "
+             "‘no assurance’ leave the outcome open (p. 1, Investment Objective). We can skip this too.")
+st.caption("Illustrative dialogue. The learner can ask for simpler wording, request a check or skip it.")
 
-# ---------------------------------------------------------------- inspiration
-st.markdown("")
-st.markdown("##### Where the ideas came from")
-c1, c2, c3, c4 = st.columns(4)
-with c1:
-    ui.soft_card("🎓", "ChatGPT Study Mode",
-                 "Build on what you know, mix up explanations and questions, two tries before the answer, keep it brief.")
-with c2:
-    ui.soft_card("✨", "Gemini Guided Learning", "Charts and visuals right inside the answer, plus quick quizzes.")
-with c3:
-    ui.soft_card("🔬", "Google LearnLM",
-                 "A 29-point checklist experts use to judge tutors, and a warning: don't hold back answers so long it frustrates people.")
-with c4:
-    ui.soft_card("🩺", "Google AMIE (Nature)",
-                 "A slow thinker and a fast talker working together, tested with simulated learners.")
+st.markdown((te.PROMPTS.parent / "RESEARCH.md").read_text().split("### How to test")[0])
 
 # ---------------------------------------------------------------- what it can show
 st.markdown("")
@@ -239,14 +198,3 @@ if lanes:
             st.altair_chart(simple_bars(topics, "model", "topics", "d", "Topics the learner has understood"),
                             width="stretch")
             st.caption("Press **Grade all tutors** in the Arena sidebar to see teaching scores here.")
-
-# ---------------------------------------------------------------- sources
-st.divider()
-st.caption(
-    "Sources: [AMIE, Nature 2026](https://www.nature.com/articles/s41586-026-10764-5) · "
-    "[LearnLM paper](https://arxiv.org/abs/2412.16429) · "
-    "[LearnLM prompt guide](https://services.google.com/fh/files/misc/learnlm_prompt_guide.pdf) · "
-    "[ChatGPT Study Mode prompt](https://simonwillison.net/2025/Jul/29/openai-introducing-study-mode/) · "
-    "[Gemini Guided Learning](https://blog.google/products/gemini/new-gemini-tools-students-august-2025/) · "
-    "[Kotak Flexicap factsheet](https://www.kotakmf.com/factsheet/July_2026/kotak/Download_pdf/Kotak%20Flexicap%20Fund_Factsheet%20One%20Pager.pdf)"
-)

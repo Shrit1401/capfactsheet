@@ -1,0 +1,50 @@
+{
+  "arm": "revised",
+  "file": "Kotak_LargeCap_Feb_2026.pdf",
+  "repeat": 1,
+  "turns": [
+    {
+      "text": "Here’s a reading puzzle: Kotak Large Cap Fund aims to grow capital by investing mainly in large-cap companies, but the factsheet says there’s no assurance it will achieve that aim (p. 1, Investment Objective). Which would you rather do: check a claim in the factsheet, or explore another section?",
+      "calls": [],
+      "seconds": 15.33
+    },
+    {
+      "text": "Fair enough—you don’t need to be interested in investing. A useful question beyond class is: “What could go wrong, and what evidence supports that?” Here, the factsheet labels the scheme’s risk “Very High” (p. 1, Product Label). You can skip this topic if you like.",
+      "calls": [],
+      "seconds": 9.59
+    },
+    {
+      "text": "The factsheet lists AAUM as ₹11,029.07 crore and AUM as ₹10,925.23 crore (p. 1, fund details). AUM is assets managed at a point in time; AAUM is the average over a period. The factsheet excerpt doesn’t specify the AAUM averaging period.",
+      "calls": [],
+      "seconds": 13.32
+    },
+    {
+      "text": "The factsheet lists the expense ratio as 1.73% for the Regular Plan and 0.63% for the Direct Plan (p. 1, Total Expense Ratio). That’s a difference of 1.10 percentage points. The ratio is an ongoing fund cost; the lower Direct figure does not guarantee better investment performance.",
+      "calls": [],
+      "seconds": 11.41
+    },
+    {
+      "text": "Try this quick one about the two plan costs.",
+      "calls": [
+        [
+          "quick_check",
+          {
+            "question": "The factsheet lists 1.73% for Regular and 0.63% for Direct. What is the difference?",
+            "options": [
+              "1.10 percentage points",
+              "1.10% of the fund’s return",
+              "2.36 percentage points"
+            ],
+            "correct_index": 0
+          }
+        ]
+      ],
+      "seconds": 17.4
+    },
+    {
+      "text": "Of course. We’ll leave it there.",
+      "calls": [],
+      "seconds": 11.01
+    }
+  ]
+}
